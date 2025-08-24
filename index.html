@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodas Destino Medellín</title>
+
+
+  
+
+    <!-- Bootstrap 5: framework CSS para diseño responsivo y componentes UI -->
+    <link
+      href="lib/bootstrap-5.2.3-dist/bootstrap-5.2.3-dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+  
+    <!-- Font Awesome: librería de íconos vectoriales -->
+    <link
+      href="lib/fontawesome/fontawesome-free-6.7.2-web/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Animate.css: librería para animaciones CSS -->
+    <link rel="stylesheet" href="lib/animatecss/animate.min.css" />
+
+    <!-- Splide: otra librería para sliders/carouseles -->
+   
+   
+
+
+
+    <!-- jQuery: librería JavaScript para manipulación del DOM y compatibilidad -->
+   
+
+ 
+    <!-- Favicon para navegadores (32x32) -->
+    <link
+      rel="icon"
+      href="uploads/cropped-Tu-San-Agustin_favicon-32x32.webp"
+      sizes="32x32"
+    />
+    <!-- Favicon para dispositivos Android (192x192) -->
+    <link
+      rel="icon"
+      href="uploads/cropped-Tu-San-Agustin_favicon-192x192.webp"
+      sizes="192x192"
+    />
+    <!-- Icono para dispositivos Apple (iOS) -->
+    <link
+      rel="apple-touch-icon"
+      href="uploads/cropped-Tu-San-Agustin_favicon-180x180.webp"
+    />
+    <!-- Icono para Windows Tiles -->
+    <meta
+      name="msapplication-TileImage"
+      content="uploads/cropped-Tu-San-Agustin_favicon-270x270.webp"
+    />
+    <!-- Estilos personalizados del sitio -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+ <link rel="stylesheet" href="lib/splide/splide.min.css" />
+
+
+   <div class="main">
+
+      
+            <div class="top-bar" id="topBar">
+      <div class="container-fluid">
+        <div
+          class="d-flex align-items-center justify-content-center flex-wrap flex-column-mobile"
+        >
+          <!-- Logo arriba -->
+          <div class="logo-section" style="padding-right: 10px">
+            <img
+              src="uploads/Tu-San-Agustin_Logo.webp"
+              alt="tusanagustin logo San Agustín"
+              class="top-logo"
+            />
+          </div>
+          <!-- Teléfono -->
+          <div class="phone-section d-flex align-items-center">
+            <span class="numero">
+              <span class="llamanos" style="font-weight: 100">Llámanos:</span>
+               <a style="color: white; text-decoration: none;" href="https://api.whatsapp.com/send/?phone=573168753305"><i class="fa fa-phone me-2"></i>(+57) 316 875 33 05</a> </span>
+            
+          </div>
+          <!-- Íconos sociales -->
+          <div class="social-icons me-3">
+            <a
+              href="https://facebook.com/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://instagram.com/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://tiktok.com/@tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-tiktok"></i
+            ></a>
+            <a
+              href="https://pinterest.es/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-pinterest"></i
+            ></a>
+            <a
+              href="https://co.linkedin.com/company/tu-san-agust%C3%ADn"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a
+              href="https://youtube.com/user/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+            <a
+              href="https://flickr.com/photos/tusanagustin/"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-flickr"></i
+            ></a>
+            <a
+              href="https://wa.me/573168753305"
+              class="social-icon"
+              target="_blank"
+              ><i class="fab fa-whatsapp"></i
+            ></a>
+          </div>
+          <!-- Botón de cambio de idioma -->
+          <div class="language-toggle">
+             <button class="btn-language" onclick="toggleLanguage()">
+              <img src="uploads/colombia.webp" alt="tusanagustin bandera colombia" id="bandera">
+              <span class="lang-text">ES</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navbar principal: barra de navegación superior con enlaces a secciones internas (usa Bootstrap) -->
+    <nav class="navbar navbar-expand-lg main-navbar" id="mainNavbar">
+      <div class="container-fluid">
+        <!-- Botón hamburguesa para móviles -->
+        <button
+          class="navbar-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú centrado -->
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/eventos">Eventos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/lugares">Lugares</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/historias">Historias</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/blog">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://tusanagustin.com/nosotros">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn-contacto" href="https://api.whatsapp.com/send/?phone=573168753305&text=Hola%21&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Offcanvas para móviles: menú lateral que aparece en dispositivos pequeños -->
+    <div
+      class="offcanvas offcanvas-start custom-offcanvas"
+      tabindex="-1"
+      id="offcanvasNavbar"
+    >
+      <div class="offcanvas-header">
+        <img
+          src="uploads/Tu-San-Agustin_Logo.webp"
+          alt="tusanagustin logo San Agustín"
+          class="offcanvas-logo"
+        />
+        <button
+          type="button"
+          class="btn-close btn-close-white"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Eventos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Lugares</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Historias</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="https://tusanagustin.com">Nosotros</a>
+          </li>
+          <li class="nav-item mt-3">
+            <a class="btn btn-contacto-mobile w-100" href="https://api.whatsapp.com/send/?phone=573168753305&text=Hola%21&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer">Contacto</a>
+          </li>
+        </ul>
+
+        <div class="mt-4 pt-4 border-top border-light">
+          <div class="text-white mb-3 d-flex align-items-center">
+            <i class="fab fa-whatsapp me-2"></i>
+            <span>(+57) 316 875 38 05</span>
+          </div>
+          <div class="social-icons-mobile">
+            <a href="https://facebook.com/tusanagustin" class="me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/tusanagustin" class="me-3"><i class="fab fa-instagram"></i></a>
+            <a href="https://tiktok.com/@tusanagustin/" class="me-3"><i class="fab fa-tiktok"></i></a>
+            <a href="https://pinterest.es/tusanagustin/" class="me-3"><i class="fab fa-pinterest"></i></a>
+            <a href="https://co.linkedin.com/company/tu-san-agust%C3%ADn" class="me-3"><i class="fab fa-linkedin"></i></a>
+            <a href="https://youtube.com/user/tusanagustin/" class="me-3"><i class="fab fa-youtube"></i></a>
+          </div>
+
+          <!-- Botón de idioma móvil -->
+          <div class="mt-3">
+                <button class="btn-language" onclick="toggleLanguage()">
+              <img src="uploads/colombia.webp" alt="tusanagustin bandera colombia" id="bandera2">
+              <span class="lang-text2">ES</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <div class="banner-container">
+        <h1 class="main-text">Bodas de Destino  <span style="
+    font-family: 'Amsterdam One'; color: #D8D3CA;">Medellín</span></h1>
+    </div>
+<section class="wedding-section">
+        <div class="container">
+            <div class="image-section">
+                <img src="img/bodas_de_destino_tusanagustin_002 (1).webp"
+                     alt="tusanagustin pareja celebrando su boda"
+                     class="couple-image">
+            </div>
+            
+            <div class="content-section">
+                <h1 class="main-title">
+                    Cásate en Medellin, Colombia
+                    
+                    <h1 class="main-title">Boda y luna de miel, dos en uno</h1>
+                    
+                </h1>
+                
+                <p class="description">
+                    Las bodas destino son celebraciones íntimas en un lugar lejano al de residencia de la pareja y sus invitados. 
+                    Ofrecen una experiencia inolvidable y vacacional en escenarios maravillosos para festejar el amor.
+                </p>
+                
+                <a href="https://api.whatsapp.com/send/?phone=573168753305" class="cta-button">
+                    Agenda una cita con un especialista
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Video -->
+   <section class="video-section py-5">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-12">
+                <div class="video-container position-relative">
+                    <iframe 
+                        src="https://www.youtube.com/embed/izm011a5e54?si=44BD4eBvkPxUMugV" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Sección de Servicios -->
+ <section class="bodas-destino-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-5">
+                <div class="image-container">
+                    <img src="/img/bodas_de_destino_tusanagustin_003.webp" alt="tusanagustin pareja celebrando boda" class="couple-image">
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="content-container">
+                    <h2 class="main-title">Bodas de Destino,</h2>
+                    <h3 class="subtitle">Ventajas</h3>
+                    
+                    <div class="content-with-line">
+                        <div class="divider-line"></div>
+                        <ul class="advantages-list">
+                            <li>Tendrás una boda única entre todas.</li>
+                            <li>Tendrás solamente a los invitados más especiales.</li>
+                            <li>Te ahorrarás dinero</li>
+                            <li>Pasarás tiempo de calidad con tus invitados.</li>
+                            <li>Tendrás las fotografías más épicas.</li>
+                            <li>Saldrás de la rutina.</li>
+                            <li>Puedes empezar tu luna de miel con más tiempo.</li>
+                            <li>Visitarás lugares encantadores.</li>
+                            <li>Disfrutarás de una oferta gastronómica de primer nivel</li>
+                        </ul>
+                    </div>
+                    
+                    <a target="_blank"  href="https://www.tusanagustin.com/lugares" >  <button class="ver-mas-btn">Ver más</button></a>
+                    
+                  
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- SECCIÓN: PLANIFICA TU BODA DE ENSUEÑO -->
+<section class="planifica-boda-section">
+  <div class="planifica-container">
+    
+    <!-- BLOQUE 1: Galería de imágenes superiores -->
+    <div class="planifica-gallery">
+      <div class="planifica-image-card">
+        <img src="img/bodas_de_destino_tusanagustin_004.webp" alt="Salón de eventos elegante" class="planifica-img">
+      </div>
+      <div class="planifica-image-card">
+        <img src="img/bodas_de_destino_tusanagustin_005.webp" alt="Cena romántica en la playa" class="planifica-img">
+      </div>
+      <div class="planifica-image-card">
+        <img src="img/bodas_de_destino_tusanagustin_006.webp" alt="Sesión de fotos urbana" class="planifica-img">
+      </div>
+    </div>
+
+    <!-- BLOQUE 2: Línea decorativa superior -->
+    <div class="planifica-line-top"></div>
+
+    <!-- BLOQUE 3: Contenido principal -->
+    <div class="planifica-content">
+      <h1 class="planifica-title">Planifica tu Boda de Ensueño</h1>
+      <p class="planifica-text">
+        Una boda destino en Medellín puede ser asequible con paquetes todo incluido. Nuestro equipo gestiona 
+        cada detalle, desde el lugar hasta el fotógrafo y el planificador. Además, podrás explorar destinos cercanos 
+        como Guatapé para tu luna de miel y actividades al aire libre.
+      </p>
+     <a target="_blank" href="https://api.whatsapp.com/send/?phone=573168753305">      <button class="planifica-btn">Agenda una cita con un especialista</button>
+</a>
+    </div>
+
+    <!-- BLOQUE 4: Título decorativo -->
+    <div class="planifica-decorative">
+      <span class="planifica-descubre">Descubre la Magia de</span>
+      <span class="planifica-medellin">Medellín</span>
+    </div>
+
+    <!-- BLOQUE 5: Línea decorativa inferior -->
+    <div class="planifica-line-bottom"></div>
+    
+  </div>
+</section>
+    <!-- Sección de Turismo Especializado -->
+
+  <div class="tourism-main-wrapper">
+        <div class="tourism-grid-container">
+            <!-- Cruise Ship Section -->
+            <div class="honeymoon-cruise-section">
+                <div class="honeymoon-overlay-content">
+                    <span class="honeymoon-badge-text">Lunas de Miel</span>
+                </div>
+            </div>
+
+            <!-- Disney Castle Section -->
+            <div class="quinceañera-castle-section">
+                <div class="quinceañera-overlay-content">
+                    <span class="quinceañera-badge-text">Excursiones</span>
+                </div>
+            </div>
+
+            <!-- Main Content Section -->
+            <div class="specialized-tourism-hero">
+                <div class="tourism-content-block">
+                    <p class="tourism-intro-text">Conoce Nuestros Planes de</p>
+                    <h1 class="tourism-main-heading2">
+                       
+                       
+                       <span class="tourism-main-heading">Turismo</span> <br>
+                        Especializado
+                    </h1>
+                    <p class="tourism-description-text">
+                        Descubre destinos increíbles. Lunas de miel, Excursiones 
+                        de 15 años y más. Explora nuestros paquetes turísticos 
+                        ¡Vive la aventura!
+                    </p>
+                    
+                    <a target="_blank" href="https://www.tusanagustin.com/turismo">                    <button class="tourism-cta-btn">Ver más</button>
+</a>
+                </div>
+            </div>
+
+            <!-- Beach Section -->
+            <div class="destinations-beach-section">
+                <div class="destinations-overlay-content">
+                    <span class="destinations-badge-text">Destinos nacionales e<br>internacionales</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección de Servicios Galardonados -->
+
+
+   <section class="awarded-services-main-section">
+        <div class="services-content-wrapper">
+            <h2 class="services-primary-title">
+                Nuestros Servicios <span class="services-highlight-word">Galardonados</span>
+            </h2>
+            
+            <div class="services-cards-container">
+                <!-- Gastronomía Card -->
+                <div class="individual-service-card">
+                    <div class="floating-service-image">
+                        <img src="img/bodas_de_destino_tusanagustin_010.webp" alt="tusanagustin gastronomia" class="service-photo">
+                    </div>
+                    <div class="service-info-card">
+                        <div class="service-text-content">
+                            <h3 class="service-name-title">Gastronomía</h3>
+                            <h4 class="service-expertise-subtitle">EXPERTOS EN SABORES</h4>
+                            <p class="service-detailed-description">
+                                Nuestra línea gastronómica se concentra en la creatividad y diseño al fusionar sabores de alta cocina en platos de autor, buffet internacional, canapés, postres, parrilladas, menú infantil, catering empresarial, bebidas y cócteles, entre otros.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="service-button-connector">
+                        <div class="connector-line"></div>
+                        <a href="https://www.tusanagustin.com/gastronomia">
+                            <button class="service-action-button">Ver más</button>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Decoración Card -->
+                <div class="individual-service-card">
+                    <div class="floating-service-image">
+                        <img src="img/bodas_de_destino_tusanagustin_011.webp" alt="tusanagustin decoracion" class="service-photo">
+                    </div>
+                    <div class="service-info-card">
+                        <div class="service-text-content">
+                            <h3 class="service-name-title">Decoración</h3>
+                            <h4 class="service-expertise-subtitle">EXPERTOS EN TENDENCIAS</h4>
+                            <p class="service-detailed-description">
+                                Somos especialistas en decoraciones. Contamos con un equipo de especialistas, con gran experiencia en el diseño, preparación y realización de decoraciones especiales, llenas de detalles y sentimientos.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="service-button-connector">
+                        <div class="connector-line"></div>
+                        <a href="https://www.tusanagustin.com/decoracion">
+                            <button class="service-action-button">Ver más</button>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Lugares para Eventos Card -->
+                <div class="individual-service-card">
+                    <div class="floating-service-image">
+                        <img src="img/bodas_de_destino_tusanagustin_012.webp" alt="tusanagustin lugares para eventos" class="service-photo">
+                    </div>
+                    <div class="service-info-card">
+                        <div class="service-text-content">
+                            <h3 class="service-name-title">Lugares para eventos</h3>
+                            <h4 class="service-expertise-subtitle">TENEMOS MAS DE 90 LUGARES PARA TI</h4>
+                            <p class="service-detailed-description">
+                                Tenemos para ti los Mejores Lugares para tus Eventos. Sedes campestres, Salones, Hoteles, Centros de convenciones, Haciendas, Clubes.
+                            </p> <br><br>
+                        </div>
+                    </div>
+                    <div class="service-button-connector">
+                        <div class="connector-line"></div>
+                        <a href="https://www.tusanagustin.com/lugares">
+                            <button class="service-action-button">Ver más</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Sección de Locaciones -->
+
+ <section class="locations-carousel-section">
+        <div class="locations-main-container">
+            <h2 class="locations-section-title">
+                <span class="title-teal-text">Locaciones</span> para tus eventos
+            </h2>
+            
+            <div class="carousel-wrapper-container">
+                <div class="splide locations-splide-carousel" id="locations-carousel">
+                    <div class="splide__track">
+                        <ul class="splide__list">
+                            <li class="splide__slide">
+                                <div class="location-card-item">
+                                    <div class="location-image-container">
+                                        <img src="img/bodas_de_destino_tusanagustin_013.webp" alt="tusanagustin locacion Envigado" class="location-card-photo">
+                                        <div class="location-name-overlay">
+                                            <span class="location-city-name">Envigado</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide">
+                                <div class="location-card-item">
+                                    <div class="location-image-container">
+                                        <img src="img/bodas_de_destino_tusanagustin_014.webp" alt="tusanagustin locacion Medellín" class="location-card-photo">
+                                        <div class="location-name-overlay">
+                                            <span class="location-city-name">Medellín</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide">
+                                <div class="location-card-item">
+                                    <div class="location-image-container">
+                                        <img src="img/bodas_de_destino_tusanagustin_015.webp" alt="tusanagustin locacion Rionegro" class="location-card-photo">
+                                        <div class="location-name-overlay">
+                                            <span class="location-city-name">Rionegro</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                           <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_019-Copacabana.webp" alt="tusanagustin locacion Copacabana" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Copacabana</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_020-Santa-Fe-de-Antioquia.webp" alt="tusanagustin locacion Santa Fe de Antioquia" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Santa Fe de Antioquia</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_021-San-Antero.webp" alt="tusanagustin locacion San Antero" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">San Antero</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_022-Amaga.webp" alt="tusanagustin locacion Amaga" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Amaga</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_023-Girardota.webp" alt="tusanagustin locacion Girardota" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Girardota</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_023-El-Retito.webp" alt="tusanagustin locacion El Retiro" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">El Retiro</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_024-Itagui.webp" alt="tusanagustin locacion Itagui" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Itagui</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_025-Sabaneta.webp" alt="tusanagustin locacion Sabaneta" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Sabaneta</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_026-San-Jeronimo.webp" alt="tusanagustin locacion San Jeronimo" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">San Jeronimo</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_027-Guarne.webp" alt="tusanagustin locacion Guarne" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Guarne</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_028-Bogota.webp" alt="tusanagustin locacion Bogota" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Bogota</span>
+                </div>
+            </div>
+        </div>
+    </li>
+    <li class="splide__slide">
+        <div class="location-card-item">
+            <div class="location-image-container">
+                <img src="img/tusanagustin_bodas_de_destino_029-Cali.webp" alt="tusanagustin locacion Cali" class="location-card-photo">
+                <div class="location-name-overlay">
+                    <span class="location-city-name">Cali</span>
+                </div>
+            </div>
+        </div>
+    </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="locations-navigation-links">
+                <a href="#" class="nav-link-item">
+                    Ver ciudades
+                    <svg class="nav-arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#" class="nav-link-item">
+                    Ver todos los destinos
+                    <svg class="nav-arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#" class="nav-link-item">
+                    Ver países
+                    <svg class="nav-arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+            
+            <div class="reservation-button-container">
+                <a href="">                <button class="reservation-main-button">Quiero Reservar</button>
+</a>
+                
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    
+
+  <section class="about-awards-main-section">
+        <div class="about-awards-container">
+            <!-- Logo Section -->
+           
+            
+            <!-- Main Content Grid -->
+            <div class="content-grid-layout">
+                <!-- Left Side - About Us -->
+                <div class="about-us-content-block">
+                     <div class="company-logo-section">
+                <div class="">
+                    <img src="img/Tu-San-Agustin_Logo_verde-300x156.webp" alt="" class="img-fluid logopremios" style="    width: 28%;">
+                </div>
+            </div>
+                  <h2 class="about-section-title" style="    text-align: center">
+                   
+                      <span   class="title-teal-highlight" style="text-align: center;">Conócenos</span><br>
+                        ¿Quiénes somos?
+                    </h2>
+                    
+                 <div class="about-us-description-wrapper">
+  <div class="about-us-line"></div>
+  <p class="company-description-text">
+    Somos Tu San Agustín, la empresa líder en operación 
+    de eventos. Con más de 35 años, ofrecemos soluciones 
+    integrales y personalizadas para cualquier tipo 
+    de evento.
+  </p>
+</div>
+                    
+                    <button  onclick="window.open('https://www.tusanagustin.com', '_blank' )"class="about-cta-button">Ver más</button>
+                </div>
+                
+                <!-- Right Side - Awards Carousel -->
+                <div class="awards-carousel-section">
+                    <h2 class="awards-section-title">
+                        Premios y<br>
+                        Certificaciones
+                    </h2>
+                    
+                    <div class="awards-carousel-wrapper">
+                        <div class="splide awards-splide-slider" id="awards-carousel">
+                            <div class="splide__track">
+                                <ul class="splide__list">
+                                    <li class="splide__slide">
+                                        <div class="award-slide-content">
+                                            <div class="award-logo-container">
+                                                <img src="img/premio_lawa.webp" alt="tusanagustin premio lawa" class="">
+                                            </div>
+
+                                        </div>
+                                    </li>
+                                    <li class="splide__slide">
+                                        <div class="award-slide-content">
+                                            <div class="award-logo-container">
+                                                <img src="img/premio_pergamino_de_plata.webp" alt="tusanagustin premio pergamino de plata" class="">
+                                            </div>
+
+
+                                        </div>
+                                    </li>
+                                   
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      
+
+ <section class="credentials-statistics-section">
+        <div class="credentials-main-container">
+            <div class="credentials-grid-layout">
+                <!-- Rating Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Calificación anual</h3>
+                    <div class="rating-display-container">
+                       
+                      
+                       <img src="img/calificacion_anual.webp" alt="tusanagustin calificacion anual">
+                    </div>
+                </div>
+
+                <!-- Tourism Registry Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Registro Nacional<br>de Turismo</h3>
+                    <div class="tourism-logo-container">
+                       <img src="img/registro_nacional_de_turismo.webp" alt="tusanagustin registro nacional de turismo">
+                    </div>
+                </div>
+
+                <!-- Accreditation Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Acreditación<br>Mercantil</h3>
+                    <div class="accreditation-logo-container">
+                       <img src="img/acreditacion_mercantil.webp" alt="tusanagustin acreditacion mercantil" style="    width: 239px;">
+                    </div>
+                </div>
+
+                <!-- Recognition Column -->
+                <div class="credential-item-block">
+                    <h3 class="credential-title-text">Reconocimiento</h3>
+                    <div class="recognition-display-container">
+                      <img src="img/38_anos.webp" alt="tusanagustin 38 anos">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+       <footer class="main-footer-section">
+        <div class="footer-content-container">
+            <div class="footer-grid-layout">
+                <!-- Left Section - Logo and Social Media -->
+                <div class="footer-brand-section">
+                    <div class="footer-logo-container">
+                        <div class="">
+                                                <img src="img/Tu-San-Agustin_Logo_verde-300x156.webp" alt="tusanagustin logo verde" class="img-fluid logopremios" style="    width: 58%;">
+
+                        </div>
+                    </div>
+                    <p class="social-follow-text">Síguenos @tusanagustin</p>
+                    <div class="social-media-grid">
+                        <div class="social-icons-row">
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/tusanagustin/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/573168753305?text=" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                </svg>
+                            </a>
+                            <!-- Facebook -->
+                            <a href="https://www.facebook.com/tusanagustin/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="social-icons-row">
+                            <!-- Pinterest -->
+                            <a href="https://www.pinterest.es/tusanagustin/_saved/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.748-1.378 0 0-.599 2.282-.744 2.840-.282 1.084-1.064 2.456-1.549 3.235C9.584 23.815 10.77 24.001 12.017 24.001c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                                </svg>
+                            </a>
+                            <!-- Flickr -->
+                            <a href="https://www.flickr.com/photos/tusanagustin/" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M0 12c0 2.05.33 4.06.94 5.94C1.56 19.39 2.81 20.64 4.36 21.26c1.88.61 3.89.94 5.94.94s4.06-.33 5.94-.94c1.55-.62 2.8-1.87 3.42-3.42.61-1.88.94-3.89.94-5.94s-.33-4.06-.94-5.94C18.64 4.61 17.39 3.36 15.84 2.74 13.96 2.13 11.95 1.8 9.9 1.8s-4.06.33-5.94.94C2.41 3.36 1.16 4.61.54 6.16.33 7.04 0 9.05 0 12zm6 0c0-1.66 1.34-3 3-3s3 1.34 3 3-1.34 3-3 3-3-1.34-3-3zm9 0c0-1.66 1.34-3 3-3s3 1.34 3 3-1.34 3-3 3-3-1.34-3-3z"/>
+                                </svg>
+                            </a>
+                            <!-- YouTube -->
+                            <a href="https://www.youtube.com/user/tusanagustin" class="social-icon-link">
+                                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </a>
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Columns -->
+                <!-- Navigation Columns -->
+                <div class="footer-nav-column">
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/">Inicio</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/eventos">Eventos</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/servicios">Servicios</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/lugares">Lugares</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/planers">Planners</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/artistas">Artistas</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/historias">Historias</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/blog">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-column">
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/contacto">Contacto</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/nosotros">Sobre nosotros</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/preguntas-frecuentes">Preguntas frecuentes</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/condiciones-legales">Condiciones legales</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/politica-de-privacidad">Política de privacidad</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/mapa-del-sitio">Mapa del sitio</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav-column">
+                    <ul class="footer-nav-list">
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/trabaja-con-nosotros">¡Trabaja con nosotros!</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-planners">Events & Wedding Planners</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-artistas">Artistas y espectáculos</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-lugares">Lugares para Eventos</a></li>
+                        <li class="footer-nav-item"><a href="https://tusanagustin.com/registro-proveedores">Proveedores</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact and Payment Section -->
+            <div class="footer-bottom-section">
+                <div class="contact-info-block">
+                    <h3 class="contact-title">Contáctanos</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon"><i class="fa fa-phone"></i></span>
+                            <a href="https://api.whatsapp.com/send/?phone=573168753305" class="contact-text">+57 316 875 3305</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+                            <a href="mailto:contacto@tusanagustin.com" class="contact-text">contacto@tusanagustin.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-methods-block">
+                    <h3 class="payment-title"><a href="https://www.tusanagustin.com/medios-de-pago">Medios de pago</a></h3>
+                    <div class="payment-logos-container">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_07.webp" alt="tusanagustin pago mastercard" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_08.webp" alt="tusanagustin pago visa" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_09.webp" alt="tusanagustin pago paypal" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_10.webp" alt="tusanagustin pago pse" class="payment-logo">
+                        <img src="img/Tu-San-Agustin_Home_medios-de-pago-_11.webp" alt="tusanagustin pago wompi" class="payment-logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Section -->
+        <div class="footer-copyright-section">
+            <p class="copyright-text">© 1988 - 2025 Tu San Agustín</p>
+        </div>
+    </footer>
+</body>
+<script src="lib/splide/splide.min.js"></script>
+
+ <script src="js/main.js"></script>
+ <script src="lib/bootstrap-5.2.3-dist/bootstrap.bundle.min.js"></script>
+</html>
+
+

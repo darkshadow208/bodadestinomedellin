@@ -1,0 +1,3282 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
+@font-face {
+    font-family: 'Alice';
+    src: url('../fonts/Alice-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Amsterdam One */
+@font-face {
+    font-family: 'Amsterdam One';
+    src: url('../fonts/AmsterdamOne-eZ12l.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Poppins Regular */
+@font-face {
+    font-family: 'Poppins-regular';
+    src: url('../fonts/Poppins-Regular_0.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Poppins Bold */
+@font-face {
+    font-family: 'Poppins';
+    src: url('../fonts/Poppins-Bold_0.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+.top-bar {
+  background-color: #5cb3a8;
+  color: white;
+  padding: 12px 0;
+  font-size: 14px;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s,
+    background 0.4s;
+  will-change: transform;
+}
+
+.top-bar.hide {
+  transform: translateY(-100%);
+}
+.top-bar {
+  background-color: #5cb3a8;
+  color: white;
+  padding: 12px 0;
+  font-size: 14px;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s,
+    background 0.4s;
+  will-change: transform;
+}
+.top-logo {
+  height: 57px;
+  width: auto;
+  padding: 12px 0;
+}
+.main-navbar.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1040;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  background: #f8f9fa;
+  animation: navbarFadeIn 0.5s;
+}
+
+@keyframes navbarFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-navbar .navbar-nav {
+  gap: 20px;
+}
+.phone-section {
+  font-weight: 500;
+  font-family: "Alice", serif;
+  font-weight: bold;
+  color: #fff;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 18px;
+  white-space: nowrap;
+}
+
+.phone-section i {
+  font-size: 16px;
+}
+
+.numero {
+  font-weight: bold;
+  margin-left: 4px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 0 18px;
+}
+
+.social-icon {
+  color: white;
+  text-decoration: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  transition: background-color 0.3s;
+  font-size: 1.25rem;
+  transition: color 0.2s;
+}
+
+.social-icon:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+.language-toggle {
+  display: flex;
+  align-items: center;
+  margin-left: 18px;
+}
+
+/* Estilos adicionales para el botón de idioma en diferentes resoluciones */
+@media (max-width: 1200px) {
+  .btn-language {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .btn-language i {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .language-toggle {
+    margin-left: 12px;
+  }
+
+  .btn-language {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .btn-language i {
+    font-size: 13px;
+  }
+}
+
+.btn-language {
+  background: linear-gradient(135deg, var(--primary-teal), #4a9d94);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-family: "Alice", serif;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(92, 179, 168, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-language::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn-language:hover::before {
+  left: 100%;
+}
+
+.btn-language:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(92, 179, 168, 0.4);
+  background: linear-gradient(135deg, #4a9d94, var(--primary-teal));
+}
+
+.btn-language:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(92, 179, 168, 0.3);
+}
+
+.btn-language i {
+  font-size: 16px;
+}
+
+.btn-language-mobile {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  color: white;
+  font-family: "Alice", serif;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+}
+
+.btn-language-mobile:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.2));
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+.btn-language-mobile:active {
+  transform: translateY(0);
+}
+
+.btn-language-mobile i {
+  font-size: 16px;
+}
+
+.lang-text {
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 18px;
+}
+
+
+.main-navbar {
+  background-color: #f8f9fa;
+  padding: 15px 0;
+  border-bottom: 1px solid #e9ecef;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s,
+    background 0.4s;
+  will-change: transform;
+  box-shadow: none;
+}
+
+.main-navbar.hide {
+  transform: translateY(-100%);
+}
+
+.main-navbar.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1040;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  background: #f8f9fa;
+  animation: navbarFadeIn 0.5s;
+}
+
+@keyframes navbarFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-navbar .navbar-nav {
+  gap: 20px;
+}
+
+.main-navbar .nav-link {
+  color: hsla(0, 0%, 40%, 0.85);
+  transition: all 0.2s;
+  font-weight: 400;
+  font-size: 19.2px;
+  padding: 8px 0;
+  font-family: Alice, sans-serif;
+}
+
+.main-navbar .nav-link:hover {
+  color: hsla(0, 0%, 40%, 0.85);
+  transition: all 0.2s;
+}
+
+.btn-contacto {
+  background-color: #5cb3a8 !important;
+  color: white !important;
+  border-radius: 25px;
+  padding: 8px 25px !important;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-contacto:hover {
+  background-color: #4a9d94 !important;
+  color: white !important;
+}
+.custom-offcanvas {
+  background-color: #5cb3a8;
+  width: 300px;
+}
+
+.offcanvas-logo {
+  height: 30px;
+  width: auto;
+}
+
+.btn-contacto-mobile {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-contacto-mobile:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+.social-icons-mobile a {
+  color: white;
+  font-size: 18px;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.social-icons-mobile a:hover {
+  opacity: 1;
+}
+@media (max-width: 991.98px) {
+  .language-toggle {
+    display: none;
+  }
+
+  .navbar-collapse {
+    display: none !important;
+  }
+
+  .top-bar {
+    padding: 8px 0;
+  }
+
+  .top-bar .d-flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .phone-section {
+    order: 1;
+  }
+
+  .logo-section {
+    order: 2;
+  }
+
+  .right-section {
+    order: 3;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 900px) {
+  .top-bar .container-fluid > .d-flex {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  .logo-section {
+    order: 1;
+    margin-bottom: 6px;
+  }
+
+  .phone-section {
+    white-space: nowrap;
+    font-size: 1.1rem;
+  }
+
+  .social-icons {
+    order: 3;
+    margin-bottom: 6px;
+  }
+
+  .language-toggle {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .social-icons {
+    gap: 5px;
+  }
+
+  .social-icon {
+    width: 25px;
+    height: 25px;
+    font-size: 11px;
+  }
+
+  .phone-section {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 600px) {
+  .top-logo {
+    height: 82px;
+  }
+  
+  .phone-section {
+    font-size: 1rem;
+  }
+  
+  .social-icon {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .phone-section {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 2px;
+    white-space: normal;
+    font-size: 0.95rem;
+  }
+}
+
+
+/* Fuentes */
+:root {
+    --primary-teal: #5cb3a8;
+    --dark-bg: #2c3e50;
+    --text-dark: #333;
+    --text-light: #666;
+}
+
+
+
+.wedding-section{
+   background: 
+                url('/img/bodas_de_destino_tusanagustin_002.webp') center/cover;
+                min-height: 500px; /* Altura mínima */
+}
+
+
+/* Sección Hero */
+
+
+.hero-section {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 1;
+    /* Forzar el comportamiento */
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); /* Ajusta la opacidad según necesites */
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .hero-bg {
+        object-position: center center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-bg {
+        object-fit: cover;
+        object-position: center 20%; /* Enfoca más arriba */
+        width: 100vw; /* Fuerza ancho completo */
+        height: 100vh; /* Fuerza alto completo */
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section {
+        min-height: 500px;
+    }
+    
+    .hero-bg {
+        object-position: center 25%;
+    }
+    
+    .hero-content {
+        padding: 15px;
+    }
+}
+
+/* Para móviles en landscape */
+@media (max-height: 500px) and (orientation: landscape) {
+    .hero-section {
+        height: 100vh;
+    }
+    
+    .hero-bg {
+        object-position: center center;
+    }
+}
+
+/* Para pantallas muy anchas */
+@media (min-width: 1400px) {
+    .hero-bg {
+        object-position: center center;
+    }
+}
+
+/* Sección de Información */
+.wedding-section {
+            position: relative;
+            height: 500px;
+            background-color: #f5f5f5;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Elementos decorativos de fondo */
+        .wedding-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, transparent 40%, #7dd3c0 41%, #7dd3c0 43%, transparent 44%);
+            opacity: 0.4;
+        }
+
+        .wedding-section::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(315deg, transparent 40%, #7dd3c0 41%, #7dd3c0 43%, transparent 44%);
+            opacity: 0.4;
+        }
+
+        .container {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .image-section {
+            flex: 0 0 40%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 20px;
+        }
+
+        .couple-image {
+                width: 100%;
+    max-width: 290px;
+    height: 502px;
+    object-fit: cover;
+   
+        }
+
+        .content-section {
+            flex: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .main-title {
+            font-family: 'Poppins';
+            font-size: 3.5rem;
+            color: #7dd3c0;
+            line-height: 1.1;
+            margin-bottom: 40px;
+            font-weight: normal;
+            max-width: 600px;
+            font-weight: 600;
+        }
+
+        .description {
+            font-family: 'Poppins-regular';
+            font-size: 1rem;
+            color: #666666;
+            line-height: 1.5;
+            margin-bottom: 50px;
+            max-width: 550px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #333333;
+            color: white;
+            padding: 20px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Alice';
+            font-size: 1.1rem;
+            font-weight: 400;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            min-width: 350px;
+        }
+
+        .cta-button:hover {
+            background-color: #222222;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .wedding-section {
+                height: auto;
+                min-height: 600px;
+            }
+
+            .container {
+                flex-direction: column;
+                height: auto;
+            }
+
+            .image-section {
+                flex: none;
+                height: 300px;
+                width: 100%;
+                padding-top:42px
+            }
+
+            .couple-image {
+                height: 250px;
+                max-width: 300px;
+            }
+
+            .content-section {
+                height: auto;
+                padding: 40px 20px;
+            }
+
+            .main-title {
+                font-size: 2.5rem;
+            }
+
+            .cta-button {
+                min-width: 280px;
+                padding: 18px 40px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 2rem;
+            }
+
+            .cta-button {
+                min-width: 250px;
+                font-size: 1rem;
+            }
+        }
+/* Sección de Video */
+.video-section {
+    background-color: #000;
+    padding: 0 !important;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 106vh; /* Ajusta la altura según necesites */
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Para pantalla completa real */
+@media (min-width: 1200px) {
+    .video-container {
+        height: 106vh;
+    }
+}
+
+/* Para tablets */
+@media (max-width: 991.98px) {
+    .video-container {
+        height: 50vh;
+    }
+}
+
+/* Para móviles */
+@media (max-width: 767.98px) {
+    .video-container {
+        height: 40vh;
+    }
+}
+
+
+/* Sección de Servicios */
+.bodas-destino-section {
+    background-color: #323639;
+    padding: 80px 0;
+    color: white;
+}
+
+.image-container {
+    padding-right: 40px;
+}
+
+.couple-image {
+    width: 100%;
+       height: 551px;
+    object-fit: cover;
+    
+}
+
+.content-container {
+    padding-left: 40px;
+}
+
+.main-title {
+       font-family: 'Alice';
+    font-size: 3.5rem;
+    color: #7dd3c0;
+    margin-bottom: 20px;
+    font-weight: normal;
+    line-height: 1.1;
+    white-space: nowrap; /* Evita que se rompa en líneas */
+    font-weight: bold;
+}
+
+.subtitle {
+    font-family: 'Arial', sans-serif;
+    font-size: 1.8rem;
+    color: white;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.content-with-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.divider-line {
+    width: 2px;
+   height: 407px;
+    background-color: white;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+.advantages-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.advantages-list li {
+    font-family: 'Arial', sans-serif;
+    font-size: 1rem;
+    color: #e2e8f0;
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.advantages-list li::before {
+    content: '•';
+    color: white;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+.ver-mas-btn {
+    background-color: #7dd3c0;
+    color: #4a5568;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-family: 'Arial', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.ver-mas-btn:hover {
+    background-color: #68c5b3;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    .content-container {
+        padding-left: 0;
+        margin-top: 40px;
+        text-align: center;
+    }
+    
+    .image-container {
+        padding-right: 0;
+        text-align: center;
+    }
+    
+    .content-with-line {
+        justify-content: center;
+        text-align: left;
+    }
+    
+    .main-title {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .bodas-destino-section {
+        padding: 60px 0;
+    }
+    
+    .couple-image {
+        height: 300px;
+    }
+    
+    .main-title {
+    font-size: 1.4rem;
+    }
+    
+    .subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .content-with-line {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .divider-line {
+        width: 100px;
+        height: 2px;
+        margin: 20px 0;
+    }
+}
+
+.ventajas-section {
+            background-color: var(--color-light-gray);
+            font-family: var(--font-sans);
+        }
+
+        /* La sombra sutil y exacta de la imagen */
+        .ventajas-image {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            border-radius: 0.5rem; /* Bootstrap 'rounded' class */
+        }
+
+        .ventajas-content .main-title {
+            font-family: var(--font-serif);
+            color: var(--color-teal);
+            font-size: 3.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .ventajas-content .subtitle {
+            color: var(--color-dark-gray);
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+
+        .ventajas-content .description {
+            color: var(--color-text-muted);
+            line-height: 1.7;
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        /* Estilo exacto del botón */
+        .btn-custom-teal {
+            background-color: var(--color-teal);
+            color: var(--color-dark-gray);
+            border: none;
+            padding: 0.8rem 2.5rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .btn-custom-teal:hover {
+            background-color: #68c5b3; /* Un tono ligeramente más oscuro al pasar el mouse */
+            color: var(--color-dark-gray);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Ajustes para que en móvil no quede pegado el texto a la imagen */
+        @media (max-width: 991.98px) {
+            .ventajas-content {
+                margin-top: 3rem;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 575.98px) {
+             .ventajas-content .main-title {
+                font-size: 2.5rem;
+             }
+             .ventajas-content .subtitle {
+                font-size: 1.5rem;
+             }
+        }
+
+        /* SECCIÓN: PLANIFICA TU BODA DE ENSUEÑO */
+.planifica-boda-section {
+  padding: 80px 20px;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.planifica-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* BLOQUE 1: Galería de imágenes superiores */
+.planifica-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.planifica-image-card {
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.planifica-image-card:hover {
+  transform: translateY(-8px);
+}
+
+.planifica-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* BLOQUE 2: Línea decorativa superior */
+.planifica-line-top {
+  width: 3px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, #4eac9f, transparent);
+  margin: 0 auto 60px;
+}
+
+/* BLOQUE 3: Contenido principal */
+.planifica-content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 80px;
+}
+
+.planifica-title {
+  font-size: 4.5rem;
+  font-weight: 600;
+  color: #4eac9f;
+  margin-bottom: 50px;
+  line-height: 1.1;
+  font-family: 'Alice';
+  font-style: bold;
+  letter-spacing: -1px;
+}
+
+.planifica-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 60px;
+  font-weight: 400;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 60px;
+   font-family: 'Poppips';
+}
+
+.planifica-btn {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 0px 41px;
+    font-size: 31px;
+  font-weight: 500;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: none;
+  box-shadow: 0 8px 25px rgba(44, 62, 80, 0.2);
+  font-family: 'Alice';
+
+}
+
+.planifica-btn:hover {
+  background: #34495e;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(44, 62, 80, 0.3);
+}
+
+/* BLOQUE 4: Título decorativo */
+.planifica-decorative {
+  text-align: center;
+  margin-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.planifica-descubre {
+  font-size: 2.2rem;
+  color: #4eac9f;
+  font-weight: 400;
+  font-family: 'Alice';
+}
+
+.planifica-medellin {
+  font-family: 'Amsterdam One';
+  font-size: 3.5rem;
+  color: #4eac9f;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* BLOQUE 5: Línea decorativa inferior */
+.planifica-line-bottom {
+  width: 3px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, #4eac9f, transparent);
+  margin: 0 auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .planifica-boda-section {
+    padding: 50px 15px;
+  }
+  
+  .planifica-gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  
+  .planifica-img {
+    height: 200px;
+  }
+  
+  .planifica-line-top {
+    height: 40px;
+    margin-bottom: 40px;
+  }
+  
+  .planifica-title {
+    font-size: 3rem;
+    margin-bottom: 35px;
+  }
+  
+  .planifica-text {
+    font-size: 1rem;
+    margin-bottom: 45px;
+  }
+  
+  .planifica-btn {
+    padding: 18px 40px;
+    font-size: 1rem;
+  }
+  
+  .planifica-decorative {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  
+  .planifica-descubre {
+    font-size: 1.8rem;
+  }
+  
+  .planifica-medellin {
+    font-size: 2.8rem;
+  }
+  
+  .planifica-line-bottom {
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .planifica-img {
+    height: 160px;
+  }
+  
+  .planifica-title {
+    font-size: 2.2rem;
+  }
+  
+  .planifica-text {
+    font-size: 0.95rem;
+  }
+  
+  .planifica-btn {
+    padding: 16px 35px;
+    width: 90%;
+    max-width: 320px;
+  }
+  
+  .planifica-descubre {
+    font-size: 1.5rem;
+  }
+  
+  .planifica-medellin {
+    font-size: 2.2rem;
+  }
+}
+
+/* Importar fuentes necesarias */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+
+/* turimos especialziado */
+
+.tourism-main-wrapper {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.tourism-grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 0;
+    height: 600px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    min-width: 100vw;
+}
+
+.tourism-image-base {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.honeymoon-cruise-section {
+    grid-column: 1;
+    grid-row: 1;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), 
+                      url('../img/bodas_de_destino_tusanagustin_007.webp');
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.quinceañera-castle-section {
+    grid-column: 1;
+    grid-row: 2;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), 
+                      url('../img/bodas_de_destino_tusanagustin_008.webp');
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.destinations-beach-section {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
+                      url('../img/bodas_de_destino_tusanagustin_009.webp');
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.specialized-tourism-hero {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    background: #4eac9f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    color: white;
+}
+
+.tourism-content-block {
+    text-align: left;
+    max-width: 450px;
+    padding-left: 20px;
+}
+
+.tourism-intro-text {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    opacity: 1;
+    color: white;
+    font-family: 'Alice';
+}
+
+.tourism-main-heading {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 0.9;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    position: relative;
+
+    font-family: 'alice' ;
+}
+.tourism-main-heading2 {
+    font-size: 56px;
+    
+    line-height: 0.9;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    position: relative;
+
+    font-family: 'alice' ;
+}
+
+.tourism-main-heading::before {
+    content: "⌄";
+    position: absolute;
+    left: -30px;
+    top: 0;
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+.tourism-description-text {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    opacity: 1;
+    color: white;
+    font-weight: 400;
+    font-family: 'Poppins-regular';
+}
+
+.tourism-cta-btn {
+    background-color: white;
+    color: #2c3e50;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tourism-cta-btn:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.honeymoon-overlay-content,
+.quinceañera-overlay-content,
+.destinations-overlay-content {
+    width: 100%;
+        text-align: center;
+}
+
+.honeymoon-badge-text,
+.quinceañera-badge-text,
+.destinations-badge-text {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #2c3e50;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    backdrop-filter: blur(10px);
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .tourism-grid-container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+        height: auto;
+    }
+    
+    .honeymoon-cruise-section {
+        grid-column: 1;
+        grid-row: 2;
+    }
+    
+    .quinceañera-castle-section {
+        grid-column: 1;
+        grid-row: 3;
+    }
+    
+    .specialized-tourism-hero {
+        grid-row: 1;
+        grid-column: 1 / 3;
+    }
+    
+    .destinations-beach-section {
+        grid-column: 2;
+        grid-row: 2 / 4;
+        min-height: 200px;
+    }
+    
+    .tourism-main-heading {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tourism-grid-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(4, auto);
+    }
+    
+    .honeymoon-cruise-section {
+        grid-column: 1;
+        grid-row: 2;
+    }
+    
+    .quinceañera-castle-section {
+        grid-column: 1;
+        grid-row: 3;
+    }
+    
+    .specialized-tourism-hero {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    .destinations-beach-section {
+        grid-column: 1;
+        grid-row: 4;
+    }
+    
+    .honeymoon-cruise-section,
+    .quinceañera-castle-section,
+    .destinations-beach-section {
+        min-height: 200px;
+    }
+    
+    .tourism-main-heading {
+        font-size: 32px;
+    }
+    
+    .tourism-content-block {
+        text-align: center;
+    }
+}
+
+
+/* servicios galardonados*/
+.awarded-services-main-section {
+    background-color: #3a3a3a;
+    padding: 80px 20px 120px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-content-wrapper {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.services-primary-title {
+    text-align: center;
+    font-size: 48px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 80px;
+    font-family: 'Georgia', serif;
+}
+
+.services-highlight-word {
+    color: #4eac9f;
+}
+
+.services-cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    justify-items: center;
+}
+
+.individual-service-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 320px;
+    width: 100%;
+}
+
+.floating-service-image {
+    width: 280px;
+    height: 180px;
+   border-radius: 27px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+    position: relative;
+}
+
+.service-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.service-info-card {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    margin-top: -40px;
+    padding-top: 60px;
+    z-index: 1;
+    position: relative;
+}
+
+.service-text-content {
+    padding: 0 25px 30px;
+    text-align: center;
+}
+
+.service-name-title {
+    color: #4eac9f;
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 15px;
+    font-family: 'Georgia', serif;
+}
+
+.service-expertise-subtitle {
+    color: #666;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.service-detailed-description {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    font-weight: 400;
+}
+
+.service-button-connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+
+.connector-line {
+    width: 2px;
+    height: 30px;
+    background-color: #4eac9f;
+    margin-bottom: 0;
+}
+
+.service-action-button {
+    background-color: #4eac9f;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Alice'
+}
+
+.service-action-button:hover {
+    background-color: #44a08d;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(78, 205, 196, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .services-cards-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+    }
+    
+    .services-primary-title {
+        font-size: 36px;
+    }
+    
+    .individual-service-card {
+        max-width: 300px;
+    }
+    
+    .floating-service-image {
+        width: 260px;
+        height: 170px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-cards-container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    
+    .services-primary-title {
+        font-size: 32px;
+        margin-bottom: 60px;
+    }
+    
+    .awarded-services-main-section {
+        padding: 60px 15px 100px;
+    }
+    
+    .individual-service-card {
+        max-width: 100%;
+    }
+    
+    .floating-service-image {
+        width: 260px;
+        height: 160px;
+    }
+    
+    .service-text-content {
+        padding: 0 20px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-primary-title {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+    
+    .service-name-title {
+        font-size: 24px;
+    }
+    
+    .floating-service-image {
+        width: 240px;
+        height: 150px;
+    }
+    
+    .service-text-content {
+        padding: 0 20px 25px;
+    }
+    
+    .service-detailed-description {
+        font-size: 13px;
+    }
+    
+    .service-expertise-subtitle {
+        font-size: 13px;
+    }
+    
+    .connector-line {
+        height: 25px;
+    }
+    
+    .service-action-button {
+        padding: 10px 25px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 360px) {
+    .floating-service-image {
+        width: 220px;
+        height: 140px;
+    }
+    
+    .services-primary-title {
+        font-size: 24px;
+    }
+    
+    .service-name-title {
+        font-size: 22px;
+    }
+}
+
+/* locaciones */
+
+.locations-carousel-section {
+    background-color: #3a3a3a;
+    padding: 80px 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.locations-main-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.locations-section-title {
+    font-size: 48px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 60px;
+    font-family: 'Georgia', serif;
+}
+
+.title-teal-text {
+    color: #4eac9f;
+}
+
+.carousel-wrapper-container {
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.locations-splide-carousel {
+    padding: 0 60px;
+}
+
+.splide__track {
+    overflow: visible;
+}
+
+.splide__list {
+    display: flex;
+    align-items: center;
+}
+
+.splide__slide {
+    display: flex;
+    justify-content: center;
+    padding: 0 15px;
+}
+
+.location-card-item {
+    width: 280px;
+   height: 390px;
+    position: relative;
+}
+
+.location-image-container {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.location-card-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.location-name-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    padding: 40px 20px 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.location-city-name {
+    color: white;
+    font-size: 24px;
+    font-weight: 500;
+    text-align: center;
+    
+    background-color: #333638;
+    width: 141px;
+    border-radius: 24px;
+    padding-bottom: 4px;
+}
+
+/* Custom Splide Arrows */
+.splide__arrow {
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    opacity: 1;
+}
+
+.splide__arrow:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.splide__arrow--prev {
+    left: 10px;
+}
+
+.splide__arrow--next {
+    right: 10px;
+}
+
+.splide__arrow svg {
+    width: 20px;
+    height: 20px;
+    fill: #3a3a3a;
+}
+
+.splide__arrow:disabled {
+    opacity: 0.5;
+}
+
+.locations-navigation-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.nav-link-item {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+}
+
+.nav-link-item:hover {
+    color: #4eac9f;
+    border-bottom-color: #4eac9f;
+}
+
+.nav-arrow-icon {
+    transition: transform 0.3s ease;
+}
+
+.nav-link-item:hover .nav-arrow-icon {
+    transform: translateX(3px);
+}
+
+.reservation-button-container {
+    margin-top: 40px;
+}
+
+.reservation-main-button {
+    background-color: #4eac9f;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Alice';
+  
+}
+.reservation-main-button:hover {
+    background-color: #44a08d;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(78, 205, 196, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .locations-section-title {
+        font-size: 36px;
+    }
+    
+    .locations-navigation-links {
+        gap: 40px;
+    }
+    
+    .location-card-item {
+        width: 260px;
+        height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .locations-section-title {
+        font-size: 32px;
+        margin-bottom: 40px;
+    }
+    
+    .locations-navigation-links {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    
+    .locations-splide-carousel {
+        padding: 0 40px;
+    }
+    
+    .location-card-item {
+        width: 240px;
+        height: 280px;
+    }
+    
+    .splide__arrow {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .splide__arrow svg {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .locations-section-title {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+    
+    .locations-splide-carousel {
+        padding: 0 30px;
+    }
+    
+    .location-card-item {
+        width: 220px;
+        height: 260px;
+    }
+    
+    .location-city-name {
+        font-size: 20px;
+    }
+    
+    .nav-link-item {
+        font-size: 14px;
+    }
+    
+    .reservation-main-button {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+}
+
+.about-awards-main-section {
+    background-color: #f8f8f8;
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+
+.about-awards-container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+@media (max-width: 480px) {
+  .about-cta-button {
+    width: 100%;
+    max-width: 300px;
+    font-size: 15px;
+  }
+  .award-logo-container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .about-us-content-block,
+  .awards-carousel-section {
+    margin-bottom: 30px;
+  }
+}
+.company-logo-section {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.san-agustin-logo {
+    display: inline-block;
+    background-color: #4eac9f;
+    border-radius: 50px;
+    padding: 12px 35px;
+    box-shadow: 0 3px 15px rgba(78, 205, 196, 0.2);
+}
+
+.logo-text {
+    color: white;
+    font-size: 28px;
+    font-family: 'Brush Script MT', cursive;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.content-grid-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 100px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-us-content-block {
+    padding-right: 20px;
+}
+
+.about-section-title {
+    font-size: 48px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 35px;
+    line-height: 1.1;
+    font-family: 'Georgia', serif;
+}
+
+.title-teal-highlight {
+    color: #4eac9f;
+}
+
+.company-description-text {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.5;
+  
+    font-weight: 400;
+    max-width: 450px;
+}
+
+.about-cta-button {
+    background-color: #4eac9f;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.about-cta-button:hover {
+    background-color: #44a08d;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(78, 205, 196, 0.3);
+}
+
+.awards-carousel-section {
+    padding-left: 20px;
+}
+
+.awards-section-title {
+    font-size: 48px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 50px;
+    line-height: 1.1;
+    font-family: 'Georgia', serif;
+}
+
+.awards-carousel-wrapper {
+    position: relative;
+    max-width: 500px;
+}
+
+.awards-splide-slider {
+    padding: 0 60px;
+}
+
+.splide__track {
+    overflow: visible;
+}
+
+.award-slide-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.award-logo-container {
+    flex-shrink: 0;
+}
+
+.award-logo-image {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    background-color: #333;
+    border: 3px solid #333;
+}
+
+.award-details-text {
+    flex: 1;
+}
+
+.award-category {
+    font-size: 11px;
+    font-weight: 700;
+    color: #666;
+    margin-bottom: 3px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.award-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 3px;
+    text-transform: uppercase;
+}
+
+.award-subtitle {
+    font-size: 12px;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.award-years {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.chamber-logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chamber-logo {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.chamber-text {
+    font-size: 9px;
+    font-weight: 600;
+    color: #666;
+    line-height: 1.1;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+}
+
+/* Custom Splide Arrows */
+.splide__arrow {
+    background: transparent;
+    border: none;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    opacity: 0.7;
+    color: #333;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.splide__arrow:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.splide__arrow--prev {
+    left: 15px;
+}
+
+.splide__arrow--next {
+    right: 15px;
+}
+
+.splide__arrow--prev::before {
+    content: '<';
+}
+
+.splide__arrow--next::before {
+    content: '>';
+}
+
+.splide__arrow svg {
+    display: none;
+}
+
+.splide__arrow:disabled {
+    opacity: 0.3;
+}
+
+.splide__list {
+    display: flex;
+    align-items: center;
+}
+
+.splide__slide {
+    display: flex;
+    justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .content-grid-layout {
+        gap: 80px;
+        max-width: 1000px;
+    }
+    
+    .about-section-title,
+    .awards-section-title {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .content-grid-layout {
+        gap: 60px;
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .about-section-title,
+    .awards-section-title {
+        font-size: 36px;
+    }
+    
+    .company-description-text {
+        font-size: 16px;
+    }
+    
+    .award-logo-image {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+.about-cta-button {
+ 
+  padding: 12px 32px;
+  background: #1bbd9b;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(27,189,155,0.12);
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family:  'Alice';
+}
+
+.about-cta-button:hover {
+  background: #159c7d;
+}
+.about-us-description-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px; /* Espacio entre línea y texto */
+  margin: 24px 0 32px 0; /* Ajusta según tu diseño */
+}
+
+.about-us-line {
+  width: 4px;
+  min-height: 70px; /* Ajusta la altura según el texto */
+  background: #1bbd9b; /* Color teal, cámbialo si usas otro */
+  border-radius: 2px;
+  margin-top: 4px; /* Opcional, para alinear mejor */
+}
+@media (max-width: 768px) {
+   .logopremios{
+           width: 48% !important;
+       
+    }
+    
+    .company-logo-section {
+        margin-bottom: 80px;
+   }
+   
+    .content-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    
+    .about-section-title,
+    .awards-section-title {
+        font-size: 32px;
+        text-align: center;
+    }
+    
+    .about-us-content-block,
+    .awards-carousel-section {
+        padding: 0;
+        text-align: center;
+    }
+    
+    .company-description-text {
+        text-align: center;
+      
+        max-width: 100%;
+    }
+    
+    .awards-carousel-wrapper {
+        margin: 0 auto;
+        max-width: 100%;
+    }
+    
+    .award-slide-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .award-details-text {
+        text-align: center;
+    }
+    
+    .chamber-logo-section {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-awards-main-section {
+        padding: 40px 15px;
+    }
+    
+    .company-logo-section {
+        margin-bottom: 60px;
+    }
+    
+    .content-grid-layout {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text {
+        font-size: 24px;
+    }
+    
+    .san-agustin-logo {
+        padding: 10px 30px;
+    }
+    
+    .about-section-title,
+    .awards-section-title {
+        font-size: 28px;
+    }
+    
+    .company-description-text {
+        font-size: 15px;
+    }
+    
+    .about-cta-button {
+        padding: 12px 28px;
+        font-size: 15px;
+    }
+    
+    .award-logo-image {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .awards-splide-slider {
+        padding: 0 40px;
+    }
+    
+    .award-years {
+        font-size: 24px;
+    }
+    
+    .award-title {
+        font-size: 14px;
+    }
+    
+    .chamber-text {
+        font-size: 8px;
+    }
+}
+
+@media (max-width: 360px) {
+    .about-section-title,
+    .awards-section-title {
+        font-size: 24px;
+    }
+    
+    .company-description-text {
+        font-size: 14px;
+    }
+    
+    .award-slide-content {
+        gap: 15px;
+    }
+    
+    .awards-splide-slider {
+        padding: 0 30px;
+    }
+}
+
+.credentials-statistics-section {
+    background-color: #333638;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+}
+
+.credentials-main-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.credentials-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+    align-items: center;
+    justify-items: center;
+}
+
+.credential-item-block {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+    width: 100%;
+}
+
+.credential-title-text {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    line-height: 1.3;
+    font-family: 'Georgia', serif;
+}
+
+/* Rating Section Styles */
+.rating-display-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.rating-number-large {
+    color: white;
+    font-size: 72px;
+    font-weight: 300;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.rating-chart-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.pie-chart-container {
+    width: 80px;
+    height: 80px;
+}
+
+.rating-pie-chart {
+    transform: rotate(-90deg);
+}
+
+.rating-stars-container {
+    display: flex;
+    gap: 4px;
+}
+
+.star-icon {
+    color: #ffd700;
+    font-size: 20px;
+}
+
+/* Tourism Logo Styles */
+.tourism-logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.colombia-tourism-logo {
+    background: linear-gradient(45deg, #ffeb3b 0%, #2196f3 50%, #f44336 100%);
+    border-radius: 12px;
+    padding: 20px 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.logo-co-text {
+    color: white;
+    font-size: 32px;
+    font-weight: 900;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.logo-colombia-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.colombia-text-yellow {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Chamber of Commerce Logo Styles */
+.accreditation-logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chamber-commerce-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.chamber-icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.chamber-symbol {
+    font-size: 36px;
+    color: #333;
+}
+
+.chamber-text-block {
+    text-align: center;
+}
+
+.chamber-main-text {
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.chamber-sub-text {
+    color: white;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+/* Recognition Section Styles */
+.recognition-display-container {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    justify-content: center;
+}
+
+.years-number-large {
+    color: white;
+    font-size: 96px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+.years-text-label {
+    color: white;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .credentials-grid-layout {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+    }
+    
+    .credential-title-text {
+        font-size: 16px;
+    }
+    
+    .rating-number-large {
+        font-size: 60px;
+    }
+    
+    .years-number-large {
+        font-size: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .credentials-grid-layout {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    
+    .credentials-statistics-section {
+        padding: 60px 15px;
+    }
+    
+    .credential-item-block {
+        min-height: 180px;
+    }
+    
+    .rating-number-large {
+        font-size: 48px;
+    }
+    
+    .years-number-large {
+        font-size: 64px;
+    }
+    
+    .years-text-label {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .credentials-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .credential-title-text {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+    
+    .rating-number-large {
+        font-size: 42px;
+    }
+    
+    .years-number-large {
+        font-size: 56px;
+    }
+    
+    .years-text-label {
+        font-size: 18px;
+    }
+    
+    .colombia-tourism-logo {
+        padding: 15px 20px;
+    }
+    
+    .logo-co-text {
+        font-size: 28px;
+    }
+    
+    .colombia-text-yellow {
+        font-size: 14px;
+    }
+    
+    .chamber-icon-circle {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .chamber-symbol {
+        font-size: 30px;
+    }
+    
+    .chamber-main-text {
+        font-size: 11px;
+    }
+    
+    .chamber-sub-text {
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 360px) {
+    .credentials-statistics-section {
+        padding: 50px 10px;
+    }
+    
+    .rating-number-large {
+        font-size: 36px;
+    }
+    
+    .years-number-large {
+        font-size: 48px;
+    }
+    
+    .pie-chart-container {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .star-icon {
+        font-size: 18px;
+    }
+}
+
+.main-footer-section {
+    background-color: #3a3a3a;
+    color: white;
+    padding: 60px 0 0;
+}
+
+.footer-content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.footer-brand-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo-container {
+    margin-bottom: 20px;
+}
+
+.san-agustin-footer-logo {
+    background-color: #4eac9f;
+    border-radius: 50px;
+    padding: 12px 30px;
+    display: inline-block;
+}
+
+.footer-logo-text {
+    color: white;
+    font-size: 24px;
+    font-family: 'Brush Script MT', cursive;
+    font-style: italic;
+}
+
+.social-follow-text {
+    color: #ccc;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.social-media-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-icons-row {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icon-link {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.social-icon-link:hover {
+    color: #4eac9f;
+}
+
+.social-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-nav-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-nav-item {
+    color: white;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    font-family: 'Alice';
+}
+
+.footer-nav-item a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.footer-nav-item a:hover {
+    color: #4eac9f;
+    transform: translateX(5px);
+}
+
+.footer-bottom-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.contact-info-block,
+.payment-methods-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-title,
+.payment-title {
+    color: #4eac9f;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    font-family: 'Georgia', serif;
+}
+
+.payment-title a {
+    color: #4eac9f;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.payment-title a:hover {
+    color: #3ba89d;
+    transform: translateX(3px);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-icon {
+    font-size: 16px;
+}
+
+.contact-text {
+    color: white;
+    font-size: 16px;
+}
+
+.contact-text[href] {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-text[href]:hover {
+    color: #4eac9f;
+    transform: translateX(3px);
+}
+
+.payment-logos-container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.payment-logo {
+    height: 30px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.payment-logo:hover {
+    opacity: 1;
+}
+
+.footer-copyright-section {
+    background-color: #2a2a2a;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.copyright-text {
+    color: #999;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .footer-grid-layout {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    
+    .footer-bottom-section {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-grid-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .footer-bottom-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .social-icons-row {
+        gap: 15px;
+    }
+    
+    .payment-logos-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-footer-section {
+        padding: 40px 0 0;
+    }
+    
+    .footer-content-container {
+        padding: 0 15px;
+    }
+    
+    .footer-grid-layout {
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+    
+    .footer-nav-item {
+        font-size: 14px;
+    }
+    
+    .contact-text {
+        font-size: 14px;
+    }
+    
+    .social-icons-row {
+        gap: 12px;
+    }
+    
+    .social-icon {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+.banner-container {
+            width: 100%;
+            max-width: 1861px;
+            height: 599px;
+            margin: 0 auto;
+            position: relative;
+            background-image: url('../img/tusanagustin_bodas_de_destino_001-banner-horizontal.webp');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .main-text {
+            color: white;
+            font-family: 'Times New Roman', serif;
+            font-size: 5rem;
+            font-weight: 300;
+            text-align: center;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+            margin: 0;
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1400px) {
+            .banner-container {
+                height: 450px;
+            }
+            
+            .main-text {
+                font-size: 4rem;
+            }
+        }
+        
+        @media (max-width: 1200px) {
+            .banner-container {
+                height: 400px;
+            }
+            
+            .main-text {
+                font-size: 3.5rem;
+                letter-spacing: 1.5px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .banner-container {
+                height: 300px;
+            }
+            
+            .main-text {
+                font-size: 2.5rem;
+                letter-spacing: 1px;
+                padding: 0 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .banner-container {
+                height: 250px;
+            }
+            
+            .main-text {
+                font-size: 1.8rem;
+                letter-spacing: 0.5px;
+                padding: 0 15px;
+            }
+        }
+
+        @media (max-width: 1200px) {
+  .btn-language {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .btn-language i {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .language-toggle {
+    margin-left: 12px;
+  }
+
+  .btn-language {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .btn-language i {
+    font-size: 13px;
+  }
+}
+
+
+@media (max-width: 900px) {
+  .top-bar .container-fluid > .d-flex {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  .logo-section {
+    order: 1;
+    margin-bottom: 6px;
+  }
+
+  .phone-section {
+    white-space: nowrap;
+    font-size: 1.1rem;
+  }
+
+  .social-icons {
+    order: 3;
+    margin-bottom: 6px;
+  }
+
+  .language-toggle {
+    display: none !important;
+  }
+}
+.btn-language {
+  background: linear-gradient(135deg, var(--primary-teal), #4a9d94);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-family: "Alice", serif;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(92, 179, 168, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-language::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn-language:hover::before {
+  left: 100%;
+}
+
+.btn-language:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(92, 179, 168, 0.4);
+  background: linear-gradient(135deg, #4a9d94, var(--primary-teal));
+}
+
+.btn-language:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(92, 179, 168, 0.3);
+}
+
+.btn-language i {
+  font-size: 16px;
+}
+
+.btn-language-mobile {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.1));
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 25px;
+  color: white;
+  font-family: "Alice", serif;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+}
+
+.btn-language-mobile:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.2));
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+.btn-language-mobile:active {
+  transform: translateY(0);
+}
+
+.btn-language-mobile i {
+  font-size: 16px;
+}
+
+.lang-text {
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}.language-toggle {
+  display: flex;
+  align-items: center;
+  margin-left: 18px;
+}
+
+/* Estilos adicionales para el botón de idioma en diferentes resoluciones */
+@media (max-width: 1200px) {
+  .btn-language {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .btn-language i {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .language-toggle {
+    margin-left: 12px;
+  }
+
+  .btn-language {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .btn-language i {
+    font-size: 13px;
+  }
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Alice' !important;
+
+}
+
+p,  a, li {
+    font-family: 'Poppins-regular' !important;
+}
